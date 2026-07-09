@@ -1,0 +1,11 @@
+Copyright (c) 2026
+
+All rights reserved.
+
+This repository is shared for academic review and reproducibility of the
+Pigeon prototype experiments. Redistribution, modification, or reuse outside
+that purpose requires permission from the authors.
+
+Third-party components retain their own licenses. In particular,
+third_party/vectorized_batchpir is distributed under the MIT License included
+in that directory.

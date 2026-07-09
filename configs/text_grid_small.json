@@ -1,0 +1,11 @@
+{
+  "mode": "sweep-grid",
+  "dataset_label": "C4-sample",
+  "corpus": "data/c4_text_1m.txt",
+  "db_sizes": [1000, 16000, 36000, 100000],
+  "cluster_grid": [256, 512, 1024],
+  "batch_sizes": [500, 1000, 2000, 5000],
+  "max_measured_queries": 1000,
+  "top_k": 1,
+  "output_csv": "results/pigeon_grid.csv"
+}

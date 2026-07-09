@@ -1,0 +1,52 @@
+# Build outputs
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+cmake_install.cmake
+build.ninja
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.pdb
+
+# CMake FetchContent and dependency builds
+_deps/
+faiss-build/
+faiss-src/
+faiss-subbuild/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data and generated embeddings
+data/c4_10k.txt
+data/c4_10k.emb.txt
+data/c4_text_*.txt
+data/*.jsonl
+data/*.jsonl.gz
+data/*.emb.txt
+!data/c4_smoke_3.emb.txt
+
+# Generated figures and temporary outputs
+figures/*.pdf
+figures/*.png
+results/plots/
+
+# Logs and editor files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

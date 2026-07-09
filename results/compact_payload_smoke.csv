@@ -1,0 +1,2 @@
+dataset,corpus_path,query_path,records,clusters,target_batch,measured_queries,top_k,pir_payload_mode,pir_payload_bytes,embedding_dim,projected,registration_ms,upload_ms,retrieval_ms,recovery_ms,total_ms,qps,kqps,query_comm_mb,response_comm_mb,total_comm_mb,comm_mb_per_query,avg_descriptors,avg_candidates,storage_mb,recovered_records,last_recovered_id
+synthetic,data\c4_10k.txt,,100,16,1,1,1,metadata,128,192,false,0.339700,3398.320700,1050.959100,0.000000,4449.695000,0.951512,0.000952,0.001465,0.014856,0.016321,0.016321,10.000000,1.000000,0.246780,0,

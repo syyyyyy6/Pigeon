@@ -1,0 +1,4 @@
+dataset,corpus_path,query_path,records,clusters,target_batch,measured_queries,top_k,pir_payload_mode,pir_payload_bytes,embedding_dim,projected,registration_ms,upload_ms,retrieval_ms,recovery_ms,total_ms,qps,kqps,query_comm_mb,response_comm_mb,total_comm_mb,comm_mb_per_query,avg_descriptors,avg_candidates,storage_mb,recovered_records,last_recovered_id
+c4_10k,data\c4_10k.txt,,100,16,100,1,1,metadata,128,192,true,0.204600,3438.584700,1141.784000,0.000000,4580.618000,0.875822,0.000876,0.001465,0.014856,0.016321,0.016321,10.000000,1.000000,0.246780,0,
+c4_10k,data\c4_10k.txt,,500,16,100,1,1,metadata,128,192,true,0.813400,11.398200,2878.181300,0.000000,2890.399500,0.347442,0.000347,0.001465,0.063448,0.064913,0.064913,43.000000,1.000000,1.254604,0,
+c4_10k,data\c4_10k.txt,,1000,16,100,1,1,metadata,128,192,true,1.637400,24.647200,5369.034000,0.000000,5395.326800,0.186253,0.000186,0.001465,0.140017,0.141481,0.141481,95.000000,1.000000,2.505836,0,

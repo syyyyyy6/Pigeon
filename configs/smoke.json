@@ -1,0 +1,10 @@
+{
+  "mode": "benchmark-only",
+  "records": 32,
+  "queries": 3,
+  "clusters": 4,
+  "top_k": 1,
+  "pir_payload_mode": "full-record",
+  "skip_recovery": false,
+  "output_csv": "results/smoke_benchmark.csv"
+}
